@@ -1,0 +1,8 @@
+[build]
+  base    = "."
+  command = "npm ci && npx vite build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  NPM_FLAGS    = "--include=dev"
